@@ -7,7 +7,7 @@
     <title>Mastering HTML Lists</title>
 
     <!-- ERROR 3: link with wrong rel value --> <!--fixed??-->
-    <link rel="styles.css" href="style.css">
+    <link rel="stylesheet" href="style.css">
 
     <!-- ERROR 4: meta tag broken --> <!--fixed??-->
     <meta charset="UTF-8">
@@ -29,7 +29,7 @@
         <!-- ERROR 9: li with wrong tag name --> <!--fixed-->
         <li>Fourth item</li>
         <!-- ERROR 10: il instead of li --> <!--fixed-->
-        <li>Fifth item</il>
+        <li>Fifth item</li>
     </ul>
 
     <h2>Ordered Lists</h2>
@@ -50,13 +50,13 @@
 
     <ul>
         <li>Main item 1</li>
-        <li>Main item 2</li>
+        <li>Main item 2
             <!-- ERROR 15: Nested ul not in li --> <!--fixed-->
-        
-        <ul>
-            <li>Sub item A</li>
-            <li>Sub item B</li>
-        </ul>
+            <ul>
+                <li>Sub item A</li>
+                <li>Sub item B</li>
+            </ul>
+        </li>
         <!-- ERROR 16: Missing closing li above --> <!--fixed-->
         <li>Main item 3</li>
     </ul>
@@ -66,22 +66,22 @@
 
     <!-- ERROR 18: ul with forward slash --> <!--fixed-->
     <ul>
-        <li>
         <li>Bullet point</li>
         <!-- ERROR 19: ol inside ul without li wrapper --> <!--fixed-->
-        <ol>
-            <li>Numbered item</li>
-            <!-- ERROR 20: Missing closing li --> <!--fixed-->
-            <li>Another number</li>
-        </ol>
+        <li>
+            <ol>
+                <li>Numbered item</li>
+                <!-- ERROR 20: Missing closing li --> <!--fixed-->
+                <li>Another number</li>
+            </ol>
+        </li>
         <li>Another bullet</li>
-    </li>
     </ul>
 
     <h3>Common List Errors</h3>
 
     <!-- ERROR 21: OL uppercase --> <!--fixed-->
-    <ol->
+    <ol>
         <!-- ERROR 22: li incomplete --> <!--fixed-->
         <li> First error</li>
         <!-- ERROR 23: Missing opening li --> <!--fixed-->
@@ -91,15 +91,13 @@
     </ol>
 
     <!-- ERROR 25: p tag inside ul (invalid) --> <!--fixed-->
-    <p>This is wrong!</p>
-        <ul>
-        
+    <ul>
         <li>Correct item</li>
         <!-- ERROR 26: h3 inside ul without li --> <!--fixed??-->
-        
         <li>Another item</li>
     </ul>
-        <h3>Wrong nesting</h3>
+    <p>This is wrong!</p>
+    <h3>Wrong nesting</h3>
 
     <h3>Description Lists</h3>
 
@@ -124,14 +122,14 @@
         <li>Don't skip nesting levels</li>
         <!-- ERROR 32: Missing closing li above --> <!--fixed-->
         <!-- ERROR 33: Empty li tags --> <!--fixed-->
-        <li>hi</li>
+        <li>Keep code organized</li>
         <li>Keep lists organized</li>
         <!-- ERROR 34: li with space in tag --> <!--fixed-->
         <li>Validate your code</li>
     </ul>
 
     <!-- ERROR 35: ol not opened --> <!--fixed-->
-    <ol>
+    </ul>
 
     <h3>List Applications</h3>
 
@@ -151,8 +149,8 @@
         <li>Todo items</li>
     </ul>
 
-    <!-- ERROR 40: ol with attribute error --> <!--later-->
-    <ol type="A" start="one">
+    <!-- ERROR 40: ol with attribute error --> <!--fixed-->
+    <ol type="A" start="1">
         <li>First letter item</li>
         <li>Second letter item</li>
         <!-- ERROR 41: Missing closing li --> <!--fixed-->
@@ -166,15 +164,15 @@
     <!-- ERROR 43: Nested ol wrong --> <!--fixed-->
     <ol>
         <li>Main point
-            
+            <ol>
                 <!-- ERROR 44: li with equals --> <!--fixed-->
                 <li>Sub point</li>
             <!-- ERROR 45: Missing closing ol --> <!--fixed-->
+            </ol>
         </li>
     </ol>
 
     <!-- ERROR 46: List item outside list --> <!--fixed-->
-    
 
     <h3>Complex Nesting</h3>
 
@@ -184,8 +182,9 @@
             <ul>
                 <li>Level 2
                     <!-- ERROR 47: ul not closed --> <!--fixed-->
-                    </ul>
+                    <ul>
                         <li>Level 3</li>
+                    </ul>
                 </li>
             </ul>
         </li>
