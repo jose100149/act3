@@ -1,33 +1,33 @@
 
-/* Activity 3: Styling Lists - 25 Errors to Find */
+/* Activity 3: Styling Lists - 25 Errors to Find */ /* fixed */
 
-/* ERROR 1: ul selector with dot (wrong for element) */
+/* ERROR 1: ul selector with dot (wrong for element) */ /* fixed */
 ul {
-    /* ERROR 2: list-style-type value wrong */
-    list-style-type: bullets;
-    /* ERROR 3: margin-left missing unit */
-    margin-left: 20;
-    /* ERROR 4: padding with text value */
-    padding: medium;
+    /* ERROR 2: list-style-type value wrong */ /* fixed */
+    list-style-type: bullet;
+    /* ERROR 3: margin-left missing unit */ /* fixed */
+    margin-left: 20px;
+    /* ERROR 4: padding with text value */ /* fixed */
+    padding: ; 10px;
 }
 
-/* ERROR 5: ol selector with wrong syntax */
-ol. {
-    /* ERROR 6: list-style-position value wrong */
-    list-style-position: inner;
+/* ERROR 5: ol selector with wrong syntax */ /* fixed */
+ol {
+    /* ERROR 6: list-style-position value wrong */ /* fixed */
+    list-style-position: inside;
     /* ERROR 7: Invalid list-style shorthand */
     list-style: square outside;
 }
 
-/* ERROR 8: li selector missing closing brace */
+/* ERROR 8: li selector missing closing brace */ /* fixed */
 li {
-    /* ERROR 9: line-height as percentage without % */
-    line-height: 150;
-    /* ERROR 10: color rgb with only 2 values */
-    color: rgb(255, 0);
-    /* ERROR 11: Missing semicolon */
-    margin-bottom: 5px
-
+    /* ERROR 9: line-height as percentage without % */ /* fixed */
+    line-height: 150%;
+    /* ERROR 10: color rgb with only 2 values */ /* fixed */
+    color: rgb(255, 0 ,0);
+    /* ERROR 11: Missing semicolon */ /* fixed */
+    margin-bottom: 5px;
+}
 /* ERROR 12: Nested list selector wrong syntax */
 ul ul {
     /* ERROR 13: margin with space in value */
